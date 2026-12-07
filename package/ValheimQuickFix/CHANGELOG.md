@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- Boat zoom aboard (`BoatZoomAboard`, on by default): anywhere aboard a boat, sitting or standing on deck, the
+  camera zooms out as far as at the helm, instead of only while steering.
+
 - Random sleep text (`RandomSleepText`, on by default): the sleep screen shows a random snore or sleepy mumble, such as
   "...five more minutes, Odin..." or "Not the Bonemass... please...", instead of always "zzzZZZzzz".
 

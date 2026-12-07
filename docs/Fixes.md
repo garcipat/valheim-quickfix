@@ -768,3 +768,17 @@ the next time the list is shown, for example after switching tab or category, or
 3. The dream text that comes after is the game's own and is not changed.
 
 **Known limits:** the lines are in English whatever the game's language.
+
+## Boat zoom aboard
+
+**Config:** `Building & Travel` → `BoatZoomAboard` (default `true`)
+**Patch:** `Patches/BoatZoomAboardPatch.cs`
+
+**Problem:** on a boat the camera can zoom out further, so you see around the sail, but only while you steer. Sitting
+on deck or standing anywhere else on the boat, the zoom is limited to the usual distance and the camera snaps back in.
+
+**Behavior:**
+
+1. Anywhere aboard a boat, standing, sitting or jumping, you can zoom out as far as at the helm.
+2. When you step off the boat, the camera comes back in to the usual distance, as it does when you let go of the helm.
+3. On land nothing changes.
