@@ -16,6 +16,7 @@ namespace ValheimQuickFix
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> RestoreShieldEnabled;
         internal static ConfigEntry<bool> PushBoatEnabled;
+        internal static ConfigEntry<bool> BoatZoomAboardEnabled;
         internal static ConfigEntry<bool> StackOnTakeAllEnabled;
         internal static ConfigEntry<bool> RestoreTombstoneSlotsEnabled;
         internal static ConfigEntry<bool> FloorsNotLeakyEnabled;
@@ -73,6 +74,12 @@ namespace ValheimQuickFix
                 "PushBoat",
                 true,
                 "Show a \"Push boat\" interaction when standing next to a boat, to push it away from you (e.g. off a beach).");
+
+            BoatZoomAboardEnabled = Config.Bind(
+                "Building & Travel",
+                "BoatZoomAboard",
+                true,
+                "Zoom the camera out as far as at the helm whenever you are aboard a boat, for example sitting or standing on deck, instead of only while steering.");
 
             StackOnTakeAllEnabled = Config.Bind(
                 "Inventory",
